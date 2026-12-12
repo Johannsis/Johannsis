@@ -201,11 +201,11 @@
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#4](https://github.com/Johannsis/portfolio-astro/pull/4#issuecomment-7400077150) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
-2. ℹ️ Labeled PR [#4](https://github.com/Johannsis/portfolio-astro/pull/4) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
-3. ℹ️ Labeled PR [#5](https://github.com/Johannsis/portfolio-astro/pull/5) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
-4. 🗣 Commented on [#5](https://github.com/Johannsis/portfolio-astro/pull/5#issuecomment-7400076293) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
-5. 🗣 Commented on [#7](https://github.com/Johannsis/portfolio-astro/pull/7#issuecomment-7400075534) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
+1. 🗣 Commented on [#31](https://github.com/Johannsis/portfolio-astro/pull/31#issuecomment-7640798752) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
+2. ℹ️ Labeled PR [#31](https://github.com/Johannsis/portfolio-astro/pull/31) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
+3. 🚀 Published release [v1.2.1](https://github.com/Johannsis/portfolio-astro/releases/tag/v1.2.1) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
+4. 🗣 Commented on [#4](https://github.com/Johannsis/portfolio-astro/pull/4#issuecomment-7400077150) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
+5. ℹ️ Labeled PR [#4](https://github.com/Johannsis/portfolio-astro/pull/4) in [Johannsis/portfolio-astro](https://github.com/Johannsis/portfolio-astro)
    [Johannsis/Johannsis](https://github.com/Johannsis/Johannsis)
 3. 🚀 Published release
    [v1.10.5](https://github.com/Johannsis/Johannsis/releases/tag/v1.10.5) in
